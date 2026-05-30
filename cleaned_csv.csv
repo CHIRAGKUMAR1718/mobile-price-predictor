@@ -1,0 +1,894 @@
+,Company Name,Model Name,RAM,Front Camera,Back Camera,Processor,Battery Capacity,Screen Size,Price
+0,Apple,iPhone 16 128GB,6,12,48,A17 Bionic,3600,6,79999
+1,Apple,iPhone 16 256GB,6,12,48,A17 Bionic,3600,6,84999
+2,Apple,iPhone 16 512GB,6,12,48,A17 Bionic,3600,6,89999
+3,Apple,iPhone 16 Plus 128GB,6,12,48,A17 Bionic,4200,7,89999
+4,Apple,iPhone 16 Plus 256GB,6,12,48,A17 Bionic,4200,7,94999
+5,Apple,iPhone 16 Plus 512GB,6,12,48,A17 Bionic,4200,7,104999
+6,Apple,iPhone 16 Pro 128GB,6,12,50,A17 Pro,4400,6,99999
+7,Apple,iPhone 16 Pro 256GB,8,12,50,A17 Pro,4400,6,104999
+8,Apple,iPhone 16 Pro 512GB,8,12,50,A17 Pro,4400,6,114999
+9,Apple,iPhone 16 Pro Max 128GB,6,12,48,A17 Pro,4500,7,109999
+10,Apple,iPhone 16 Pro Max 256GB,8,12,48,A17 Pro,4500,7,114999
+11,Apple,iPhone 16 Pro Max 512GB,8,12,48,A17 Pro,4500,7,124999
+12,Apple,iPhone 15 128GB,6,12,48,A16 Bionic,3200,6,74999
+13,Apple,iPhone 15 256GB,6,12,48,A16 Bionic,3200,6,79999
+14,Apple,iPhone 15 512GB,6,12,48,A16 Bionic,3200,6,89999
+15,Apple,iPhone 15 Plus 128GB,6,12,48,A16 Bionic,4300,7,84999
+16,Apple,iPhone 15 Plus 256GB,6,12,48,A16 Bionic,4300,7,94999
+17,Apple,iPhone 15 Plus 512GB,6,12,48,A16 Bionic,4300,7,104999
+18,Apple,iPhone 15 Pro 128GB,6,12,48,A16 Bionic,4400,6,99999
+19,Apple,iPhone 15 Pro 256GB,8,12,48,A16 Bionic,4400,6,109999
+20,Apple,iPhone 15 Pro 512GB,8,12,48,A16 Bionic,4400,6,119999
+21,Apple,iPhone 15 Pro Max 128GB,6,12,48,A16 Bionic,4500,7,114999
+22,Apple,iPhone 15 Pro Max 256GB,8,12,48,A16 Bionic,4500,7,124999
+23,Apple,iPhone 15 Pro Max 512GB,8,12,48,A16 Bionic,4500,7,134999
+24,Apple,iPhone 14 128GB,6,12,12,A15 Bionic,3200,6,69999
+25,Apple,iPhone 14 256GB,6,12,12,A15 Bionic,3200,6,74999
+26,Apple,iPhone 14 512GB,6,12,12,A15 Bionic,3200,6,84999
+27,Apple,iPhone 14 Plus 128GB,6,12,12,A15 Bionic,4325,7,79999
+28,Apple,iPhone 14 Plus 256GB,6,12,12,A15 Bionic,4325,7,84999
+29,Apple,iPhone 14 Plus 512GB,6,12,12,A15 Bionic,4325,7,94999
+30,Apple,iPhone 14 Pro 128GB,6,12,48,A16 Bionic,4200,6,109999
+31,Apple,iPhone 14 Pro 256GB,8,12,48,A16 Bionic,4200,6,119999
+32,Apple,iPhone 14 Pro 512GB,8,12,48,A16 Bionic,4200,6,134999
+33,Apple,iPhone 14 Pro Max 128GB,6,12,48,A16 Bionic,4500,7,124999
+34,Apple,iPhone 14 Pro Max 256GB,8,12,48,A16 Bionic,4500,7,134999
+35,Apple,iPhone 14 Pro Max 512GB,8,12,48,A16 Bionic,4500,7,144999
+36,Apple,iPhone 13 mini 128GB,4,12,12,A15 Bionic,2438,5,69900
+37,Apple,iPhone 13 mini 256GB,4,12,12,A15 Bionic,2438,5,74900
+38,Apple,iPhone 13 mini 512GB,4,12,12,A15 Bionic,2438,5,84900
+39,Apple,iPhone 13 128GB,4,12,12,A15 Bionic,3240,6,74900
+40,Apple,iPhone 13 256GB,4,12,12,A15 Bionic,3240,6,84900
+41,Apple,iPhone 13 512GB,4,12,12,A15 Bionic,3240,6,94900
+42,Apple,iPhone 13 Pro 128GB,6,12,12,A15 Bionic,3095,6,119900
+43,Apple,iPhone 13 Pro 256GB,6,12,12,A15 Bionic,3095,6,129900
+44,Apple,iPhone 13 Pro 512GB,6,12,12,A15 Bionic,3095,6,139900
+45,Apple,iPhone 13 Pro Max 128GB,6,12,12,A15 Bionic,4352,7,129900
+46,Apple,iPhone 13 Pro Max 256GB,6,12,12,A15 Bionic,4352,7,139900
+47,Apple,iPhone 13 Pro Max 512GB,6,12,12,A15 Bionic,4352,7,149900
+48,Apple,iPhone 12 mini 64GB,4,12,12,A14 Bionic,2227,5,69900
+49,Apple,iPhone 12 mini 128GB,4,12,12,A14 Bionic,2227,5,74900
+50,Apple,iPhone 12 mini 256GB,4,12,12,A14 Bionic,2227,5,84900
+51,Apple,iPhone 12 64GB,4,12,12,A14 Bionic,2815,6,74900
+52,Apple,iPhone 12 128GB,4,12,12,A14 Bionic,2815,6,84900
+53,Apple,iPhone 12 256GB,4,12,12,A14 Bionic,2815,6,94900
+54,Apple,iPhone 12 Pro 128GB,6,12,12,A14 Bionic,2815,6,119900
+55,Apple,iPhone 12 Pro 256GB,6,12,12,A14 Bionic,2815,6,129900
+56,Apple,iPhone 12 Pro 512GB,6,12,12,A14 Bionic,2815,6,139900
+57,Apple,iPhone 12 Pro Max 128GB,6,12,12,A14 Bionic,3687,7,129900
+58,Apple,iPhone 12 Pro Max 256GB,6,12,12,A14 Bionic,3687,7,139900
+59,Apple,iPhone 12 Pro Max 512GB,6,12,12,A14 Bionic,3687,7,149900
+60,Apple,iPhone 11 64GB,4,12,12,A13 Bionic,3110,6,64900
+61,Apple,iPhone 11 128GB,4,12,12,A13 Bionic,3110,6,74900
+62,Apple,iPhone 11 256GB,4,12,12,A13 Bionic,3110,6,84900
+63,Apple,iPhone 11 Pro 64GB,4,12,12,A13 Bionic,3046,6,99900
+64,Apple,iPhone 11 Pro 256GB,4,12,12,A13 Bionic,3046,6,109900
+65,Apple,iPhone 11 Pro 512GB,4,12,12,A13 Bionic,3046,6,119900
+66,Apple,iPhone 11 Pro Max 64GB,4,12,12,A13 Bionic,3969,6,109900
+67,Apple,iPhone 11 Pro Max 256GB,4,12,12,A13 Bionic,3969,6,119900
+68,Apple,iPhone 11 Pro Max 512GB,4,12,12,A13 Bionic,3969,6,129900
+69,Apple,iPhone X 64GB,3,7,12,A11 Bionic,2716,6,89900
+70,Apple,iPhone X 256GB,3,7,12,A11 Bionic,2716,6,99900
+71,Apple,iPhone XS 64GB,4,7,12,A12 Bionic,2658,6,99900
+72,Apple,iPhone XS 256GB,4,7,12,A12 Bionic,2658,6,109900
+73,Apple,iPhone XS 512GB,4,7,12,A12 Bionic,2658,6,119900
+74,Apple,iPhone XS Max 64GB,4,7,12,A12 Bionic,3174,6,109900
+75,Apple,iPhone XS Max 256GB,4,7,12,A12 Bionic,3174,6,119900
+76,Apple,iPhone XS Max 512GB,4,7,12,A12 Bionic,3174,6,129900
+77,Apple,iPhone XR 64GB,3,7,12,A12 Bionic,2942,6,64900
+78,Apple,iPhone XR 128GB,3,7,12,A12 Bionic,2942,6,74900
+79,Apple,iPhone XR 256GB,3,7,12,A12 Bionic,2942,6,84900
+80,Apple,iPad Air 10.9-inch 64GB,4,12,12,A14 Bionic,7608,11,54900
+81,Apple,iPad Air 10.9-inch 256GB,4,12,12,A14 Bionic,7608,11,64900
+82,Apple,iPad 10.2-inch 32GB,3,12,8,A13 Bionic,8612,10,29900
+83,Apple,iPad 10.2-inch 128GB,3,12,8,A13 Bionic,8612,10,39900
+84,Apple,iPad Mini 7.9-inch 64GB,3,7,8,A12 Bionic,5124,8,39900
+85,Apple,iPad Mini 7.9-inch 256GB,3,7,8,A12 Bionic,5124,8,49900
+86,Apple,iPad Pro 11-inch 128GB,4,7,12,A12Z Bionic,7812,11,71900
+87,Apple,iPad Pro 11-inch 256GB,4,7,12,A12Z Bionic,7812,11,89900
+88,Apple,iPad Pro 11-inch 512GB,6,7,12,A12Z Bionic,7812,11,109900
+89,Apple,iPad Pro 12.9-inch 128GB,6,7,12,A12Z Bionic,9720,13,94900
+90,Apple,iPad Pro 12.9-inch 256GB,6,7,12,A12Z Bionic,9720,13,109900
+91,Apple,iPad Pro 12.9-inch 512GB,6,7,12,A12Z Bionic,9720,13,119900
+92,Apple,iPad Pro 13-inch 128GB,6,7,12,A12Z Bionic,10307,13,119900
+93,Apple,iPad Pro 13-inch 256GB,6,7,12,A12Z Bionic,10307,13,139900
+99,Samsung,Galaxy S24+ 128GB,8,12,50,Exynos 2400,4800,7,89900
+100,Samsung,Galaxy S24+ 256GB,8,12,50,Exynos 2400,4800,7,99900
+101,Samsung,Galaxy S24 128GB,8,12,50,Exynos 2400,4000,6,79900
+102,Samsung,Galaxy S24 256GB,8,12,50,Exynos 2400,4000,6,89900
+105,Samsung,Galaxy S23+ 128GB,8,12,50,Snapdragon 8 Gen 2,4700,7,79900
+106,Samsung,Galaxy S23+ 256GB,8,12,50,Snapdragon 8 Gen 2,4700,7,89900
+107,Samsung,Galaxy S23 128GB,8,12,50,Snapdragon 8 Gen 2,3900,6,69900
+108,Samsung,Galaxy S23 256GB,8,12,50,Snapdragon 8 Gen 2,3900,6,79900
+109,Samsung,Galaxy S22 Ultra 128GB,12,10,108,Exynos 2200,5000,7,94900
+110,Samsung,Galaxy S22 Ultra 256GB,12,10,108,Exynos 2200,5000,7,104900
+111,Samsung,Galaxy S22+ 128GB,8,10,50,Exynos 2200,4500,7,79900
+112,Samsung,Galaxy S22+ 256GB,8,10,50,Exynos 2200,4500,7,89900
+113,Samsung,Galaxy S22 128GB,8,10,50,Exynos 2200,3800,6,69900
+114,Samsung,Galaxy S22 256GB,8,10,50,Exynos 2200,3800,6,79900
+117,Samsung,Galaxy Z Flip 5 256GB,8,12,12,Snapdragon 8 Gen 2,3700,7,94900
+118,Samsung,Galaxy Z Flip 5 512GB,8,12,12,Snapdragon 8 Gen 2,3700,7,104900
+119,Samsung,Galaxy Z Fold 4 256GB,12,10,50,Snapdragon 8 Gen 1,4400,8,134900
+121,Samsung,Galaxy Z Flip 4 256GB,8,10,12,Snapdragon 8 Gen 1,3700,7,84900
+122,Samsung,Galaxy Z Flip 4 512GB,8,10,12,Snapdragon 8 Gen 1,3700,7,94900
+123,Samsung,Galaxy A54 128GB,6,32,50,Exynos 1380,5000,6,27999
+124,Samsung,Galaxy A54 256GB,6,32,50,Exynos 1380,5000,6,32999
+125,Samsung,Galaxy A34 128GB,6,13,48,MediaTek Dimensity 1080,5000,7,22999
+126,Samsung,Galaxy A34 256GB,6,13,48,MediaTek Dimensity 1080,5000,7,27999
+127,Samsung,Galaxy A24 128GB,6,13,50,MediaTek Helio G99,5000,6,19999
+128,Samsung,Galaxy A24 256GB,6,13,50,MediaTek Helio G99,5000,6,24999
+129,Samsung,Galaxy A14 128GB,4,13,50,Exynos 850,5000,7,18499
+130,Samsung,Galaxy A14 256GB,4,13,50,Exynos 850,5000,7,21999
+131,Samsung,Galaxy A04 64GB,4,5,50,Exynos 850,5000,6,14999
+132,Samsung,Galaxy A04 128GB,4,5,50,Exynos 850,5000,6,18499
+133,Samsung,Galaxy M54 128GB,8,32,108,Exynos 1380,6000,7,23999
+134,Samsung,Galaxy M54 256GB,8,32,108,Exynos 1380,6000,7,26999
+135,Samsung,Galaxy M34 128GB,6,13,50,Exynos 1280,6000,6,17999
+136,Samsung,Galaxy M34 256GB,6,13,50,Exynos 1280,6000,6,20999
+137,Samsung,Galaxy M14 128GB,4,13,50,Exynos 850,6000,7,14999
+138,Samsung,Galaxy M14 256GB,4,13,50,Exynos 850,6000,7,17999
+139,Samsung,Galaxy M04 64GB,4,5,13,MediaTek Helio P35,5000,6,12999
+140,Samsung,Galaxy M04 128GB,4,5,13,MediaTek Helio P35,5000,6,15999
+141,Samsung,Galaxy F54 128GB,8,32,108,Exynos 1380,6000,7,23999
+142,Samsung,Galaxy F54 256GB,8,32,108,Exynos 1380,6000,7,26999
+143,Samsung,Galaxy F34 128GB,6,13,50,Exynos 1280,6000,6,18999
+144,Samsung,Galaxy F34 256GB,6,13,50,Exynos 1280,6000,6,21999
+145,Samsung,Galaxy F14 128GB,4,13,50,Exynos 850,6000,7,14999
+146,Samsung,Galaxy F14 256GB,4,13,50,Exynos 850,6000,7,17999
+147,Samsung,Galaxy Note 20 Ultra 128GB,12,10,108,Exynos 990,4500,7,99999
+148,Samsung,Galaxy Note 20 Ultra 256GB,12,10,108,Exynos 990,4500,7,104999
+149,Samsung,Galaxy Note 20 128GB,8,10,108,Exynos 990,4300,7,77999
+150,Samsung,Galaxy Note 20 256GB,8,10,108,Exynos 990,4300,7,89999
+151,Samsung,Galaxy Note 10+ 256GB,12,10,12,Exynos 9825,4300,7,74999
+152,Samsung,Galaxy Note 10+ 512GB,12,10,12,Exynos 9825,4300,7,84999
+153,Samsung,Galaxy Note 10 256GB,8,10,12,Exynos 9825,3500,6,64999
+154,Samsung,Galaxy Note 10 128GB,8,10,12,Exynos 9825,3500,6,59999
+155,Samsung,Galaxy Xcover 6 Pro 128GB,6,13,50,Exynos 1380,4050,7,28999
+156,Samsung,Galaxy Xcover 5 64GB,4,5,16,Exynos 850,3000,5,17499
+157,Samsung,Galaxy J8 64GB,4,16,16,Snapdragon 450,3500,6,18990
+158,Samsung,Galaxy J7 Pro 64GB,3,13,13,Exynos 7870,3600,6,18990
+159,Samsung,Galaxy J6+ 64GB,4,8,13,Snapdragon 425,3300,6,15999
+160,Samsung,Galaxy J4 16GB,2,5,13,Exynos 7570,3000,6,9990
+161,Samsung,Galaxy C9 Pro 64GB,6,16,16,Snapdragon 653,4000,6,32990
+162,Samsung,Galaxy C7 Pro 64GB,4,16,16,Snapdragon 625,3300,6,22990
+163,Samsung,Galaxy C5 32GB,4,8,16,Snapdragon 617,2600,5,19990
+164,Samsung,Galaxy W22 5G 256GB,12,10,108,Snapdragon 888,4500,8,99999
+165,Samsung,Galaxy W21 5G 256GB,12,10,108,Snapdragon 888,4500,8,89999
+166,Samsung,Galaxy Tab S9 Ultra 256GB,12,12,13,Snapdragon 8 Gen 2,11200,15,114999
+167,Samsung,Galaxy Tab S9+ 256GB,12,12,13,Snapdragon 8 Gen 2,10090,12,99999
+168,Samsung,Galaxy Tab S9 128GB,8,12,13,Snapdragon 8 Gen 2,8400,11,85999
+169,Samsung,Galaxy Tab S9 FE 128GB,6,12,8,Exynos 1380,8000,11,49999
+170,Samsung,Galaxy Tab S8 Ultra 256GB,12,12,13,Snapdragon 8 Gen 1,11200,15,109999
+171,Samsung,Galaxy Tab S8+ 256GB,8,12,13,Snapdragon 8 Gen 1,10090,12,94999
+172,Samsung,Galaxy Tab S8 128GB,8,12,13,Snapdragon 8 Gen 1,8000,11,74999
+173,Samsung,Galaxy Tab A9+ 128GB,8,5,8,Snapdragon 695,7040,11,22999
+174,Samsung,Galaxy Tab A9 64GB,4,2,8,MediaTek Helio G99,5100,9,16999
+175,Samsung,Galaxy Tab A8 64GB,4,5,8,Unisoc T618,7040,10,17999
+176,Samsung,Galaxy Tab A7 Lite 32GB,3,2,8,MediaTek Helio P22T,5100,9,11999
+177,Samsung,Galaxy Tab Active 5 128GB,6,5,13,Exynos 1380,5050,8,54999
+178,Samsung,Galaxy Tab Active 4 Pro 128GB,6,8,13,Snapdragon 778G,7600,10,64999
+179,Samsung,Galaxy Tab Active 3 64GB,4,5,13,Exynos 9810,5050,8,44999
+180,Samsung,Galaxy Tab E 10.1 16GB,2,2,5,Spreadtrum SC8830,5000,10,9999
+181,Samsung,Galaxy Tab E 8.0 16GB,2,2,5,Qualcomm MSM8916,5000,8,8499
+182,OnePlus,OnePlus 12 256GB,12,32,50,Snapdragon 8 Gen 3,5000,7,74999
+183,OnePlus,OnePlus 12R 256GB,12,16,50,Snapdragon 8 Gen 2,4500,7,49999
+184,OnePlus,OnePlus 11 256GB,12,16,50,Snapdragon 8 Gen 1,5000,7,54999
+185,OnePlus,OnePlus 11R 256GB,12,16,50,Snapdragon 8 Gen 1,5000,7,44999
+186,OnePlus,OnePlus Nord 3 256GB,12,16,50,MediaTek Dimensity 9000,5000,7,34999
+187,OnePlus,OnePlus Nord CE 3 128GB,8,16,50,Snapdragon 782G,5000,7,22999
+188,OnePlus,OnePlus Nord CE 3 Lite 128GB,8,16,108,Snapdragon 695,5000,7,17999
+189,OnePlus,OnePlus Nord N30 5G 128GB,8,16,64,MediaTek Dimensity 6020,5000,7,16999
+190,OnePlus,OnePlus Open 256GB,16,32,48,Snapdragon 8 Gen 2,4800,8,74999
+191,OnePlus,OnePlus 10 Pro 256GB,12,32,50,Snapdragon 8 Gen 1,5000,7,64999
+192,OnePlus,OnePlus 10T 256GB,12,16,50,Snapdragon 8+ Gen 1,4500,7,54999
+193,OnePlus,OnePlus 9 Pro 256GB,12,16,48,Snapdragon 888,4500,7,59999
+194,OnePlus,OnePlus 9 128GB,8,16,48,Snapdragon 888,4500,7,39999
+195,OnePlus,OnePlus 11 Pro 256GB,16,32,50,Snapdragon 8 Gen 2,5000,7,74999
+196,OnePlus,OnePlus Nord 2T 128GB,8,32,50,MediaTek Dimensity 1300,4500,6,28999
+197,OnePlus,OnePlus Nord 2 128GB,8,32,50,MediaTek Dimensity 1200-AI,4500,6,27999
+198,OnePlus,OnePlus Nord N200 64GB,4,16,13,Snapdragon 480,5000,6,15999
+199,OnePlus,OnePlus Nord N100 64GB,4,8,13,Qualcomm Snapdragon 460,5000,7,12999
+200,OnePlus,OnePlus 8T Cyberpunk 2077 Edition 256GB,12,16,48,Snapdragon 865,4500,7,45999
+201,OnePlus,OnePlus 9T 128GB,8,16,48,Snapdragon 888,4500,7,49999
+202,OnePlus,OnePlus 8T 256GB,12,16,48,Snapdragon 865,4500,7,42999
+203,OnePlus,OnePlus 10T 5G 256GB,12,16,50,Snapdragon 8+ Gen 1,4500,7,54999
+204,OnePlus,OnePlus 9R 5G 128GB,8,16,48,Snapdragon 870,4500,7,39999
+205,OnePlus,OnePlus 8 Pro 256GB,12,16,48,Snapdragon 865,4510,7,54999
+206,OnePlus,OnePlus 8 128GB,8,16,48,Snapdragon 865,4300,7,41999
+207,OnePlus,OnePlus Nord CE 2 Lite 128GB,6,16,64,MediaTek Dimensity 900,5000,7,19999
+208,OnePlus,OnePlus Nord CE 2 128GB,8,16,64,MediaTek Dimensity 1200,4500,6,23999
+209,OnePlus,OnePlus Nord 1 128GB,6,16,48,Snapdragon 765G,4115,6,22999
+210,OnePlus,OnePlus Nord CE 5G 128GB,6,16,64,Snapdragon 750G,4500,6,24999
+211,OnePlus,OnePlus Nord 2 5G 128GB,8,32,50,MediaTek Dimensity 1200-AI,4500,6,27999
+212,OnePlus,OnePlus Nord N100 5G 64GB,4,8,13,Qualcomm Snapdragon 460,5000,7,12999
+213,OnePlus,OnePlus Nord N10 5G 128GB,6,16,64,Qualcomm Snapdragon 690,4300,6,19999
+214,OnePlus,OnePlus 8R 128GB,8,16,48,Snapdragon 865,4300,7,41999
+215,OnePlus,OnePlus 7R 128GB,6,16,48,Snapdragon 855,3700,6,38999
+216,OnePlus,OnePlus 6T McLaren Edition 256GB,10,16,20,Snapdragon 845,3700,6,50999
+217,OnePlus,OnePlus 5T Star Wars Edition 128GB,6,16,16,Snapdragon 835,3300,6,34999
+218,OnePlus,OnePlus 13R 128GB,8,16,50,Snapdragon 8 Gen 2,4500,7,74999
+219,OnePlus,OnePlus 11T 128GB,12,32,50,Snapdragon 8 Gen 2,5000,7,74999
+220,OnePlus,OnePlus 10R 128GB,8,16,50,MediaTek Dimensity 8100,4500,7,49999
+221,OnePlus,OnePlus 7 Pro 5G 256GB,12,16,48,Snapdragon 855,4000,7,59999
+222,OnePlus,OnePlus 6 Special Edition 128GB,6,16,20,Snapdragon 845,3300,6,37999
+223,OnePlus,OnePlus 5 Special Edition 128GB,8,16,20,Snapdragon 835,3300,6,36999
+224,OnePlus,OnePlus Nord X 128GB,8,32,64,Snapdragon 765G,4000,6,24999
+225,OnePlus,OnePlus 8 Pro McLaren Edition 256GB,12,16,48,Snapdragon 865,4510,7,59999
+226,OnePlus,OnePlus 8T Cyberpunk Edition 256GB,12,16,48,Snapdragon 865,4500,7,58999
+227,OnePlus,OnePlus 7T Pro 5G McLaren Edition 256GB,12,16,48,Snapdragon 855,4085,7,69999
+228,OnePlus,OnePlus 15R 128GB,12,32,50,Snapdragon 8 Gen 3,5000,7,74999
+229,OnePlus,OnePlus 14+ 128GB,8,16,64,Snapdragon 8 Gen 2,4800,7,69999
+230,OnePlus,OnePlus 13 Pro 256GB,12,32,50,Snapdragon 8 Gen 2,5000,7,74999
+231,OnePlus,OnePlus 12T 5G 256GB,12,16,50,Snapdragon 8 Gen 2,5000,7,74999
+232,OnePlus,OnePlus Pad,8,8,13,MediaTek Dimensity 9000,9510,12,39999
+233,OnePlus,OnePlus Pad 2,8,8,13,MediaTek Dimensity 9000,9510,12,44999
+234,OnePlus,OnePlus Pad Pro,12,16,50,Snapdragon 8 Gen 3,11000,12,69999
+235,Vivo,X200 128GB,12,32,50,Dimensity 9400,6000,7,119999
+236,Vivo,X200 256GB,12,32,50,Dimensity 9400,6000,7,129999
+239,Vivo,X200 Pro Mini 256GB,16,32,50,Dimensity 9400,5700,6,109999
+240,Vivo,V40e 128GB,8,44,64,Snapdragon 778G,4100,6,44999
+241,Vivo,Y200 GT 128GB,12,16,64,Dimensity 1200,5000,7,39999
+242,Vivo,T3 5G 128GB,8,16,50,Snapdragon 870,5000,7,34999
+243,Vivo,Y100 5G 128GB,8,16,64,Dimensity 900,4500,6,29999
+244,Vivo,S18 Pro 256GB,12,32,108,Snapdragon 8 Gen 2,4700,7,59999
+245,Vivo,V30 Pro 128GB,12,32,64,Dimensity 1100,4500,6,49999
+246,Vivo,iQOO 12 256GB,16,16,50,Snapdragon 8 Gen 3,5000,7,64999
+247,Vivo,Z3 64GB,6,12,16,Snapdragon 710,3315,6,22999
+248,Vivo,V9 64GB,4,24,16,Snapdragon 626,3260,6,19999
+249,Vivo,X9 Plus 128GB,6,20,16,Snapdragon 653,4000,6,24999
+250,Vivo,Y81 32GB,3,5,13,MediaTek Helio P22,3260,6,12999
+251,Vivo,X5Max 16GB,2,5,13,Snapdragon 615,2300,6,16999
+252,Vivo,V5 Plus 64GB,4,20,16,Snapdragon 625,3055,6,22999
+253,Vivo,Y95 64GB,4,20,13,Snapdragon 439,4030,6,16999
+254,Vivo,V3 Max 32GB,4,8,13,Snapdragon 652,3000,6,13999
+255,Vivo,X3S 16GB,1,5,13,MediaTek MT6592,2000,5,10999
+256,Vivo,Y66 32GB,3,16,13,Snapdragon 430,3000,6,14999
+257,Vivo,V19 128GB,8,32,48,Qualcomm Snapdragon 712,4500,6,27990
+258,Vivo,V19 256GB,8,32,48,Qualcomm Snapdragon 712,4500,6,31990
+259,Vivo,V17 Pro 128GB,8,32,48,Qualcomm Snapdragon 675,4100,6,27990
+260,Vivo,V17 Pro 256GB,8,32,48,Qualcomm Snapdragon 675,4100,6,33990
+261,Vivo,Y12s 64GB,3,8,13,MediaTek Helio P35,5000,7,10990
+262,Vivo,Y12s 128GB,4,8,13,MediaTek Helio P35,5000,7,13990
+263,Vivo,S1 Pro 128GB,6,32,48,MediaTek Helio P65,4500,6,19990
+264,Vivo,S1 Pro 256GB,6,32,48,MediaTek Helio P65,4500,6,24990
+265,Vivo,Y11 32GB,3,8,13,Qualcomm Snapdragon 439,5000,6,10999
+266,Vivo,Y11 64GB,3,8,13,Qualcomm Snapdragon 439,5000,6,13490
+267,Vivo,V15 128GB,6,32,48,MediaTek Helio P70,4000,7,22990
+268,Vivo,V15 256GB,6,32,48,MediaTek Helio P70,4000,7,26990
+269,Vivo,X27 Pro 128GB,8,32,48,Qualcomm Snapdragon 710,4000,6,35990
+270,Vivo,X27 Pro 256GB,8,32,48,Qualcomm Snapdragon 710,4000,6,39990
+271,Vivo,Y30 128GB,4,8,13,MediaTek Helio P35,5000,6,14990
+272,Vivo,Y30 64GB,3,8,13,MediaTek Helio P35,5000,6,11990
+273,Vivo,Z1 Pro 64GB,4,16,16,Qualcomm Snapdragon 712,4500,7,18990
+274,Vivo,Z1 Pro 128GB,6,16,16,Qualcomm Snapdragon 712,4500,7,22990
+275,Vivo,X21 128GB,6,12,12,Qualcomm Snapdragon 660,3200,6,24990
+276,Vivo,X21 64GB,4,12,12,Qualcomm Snapdragon 660,3200,6,21990
+277,Vivo,V23e 128GB,8,50,64,MediaTek Helio G96,4050,6,20999
+278,Vivo,V23e 256GB,8,50,64,MediaTek Helio G96,4050,6,24999
+279,Vivo,Y33s 128GB,8,16,50,MediaTek Helio G80,5000,7,17999
+280,Vivo,Y33s 64GB,4,16,50,MediaTek Helio G80,5000,7,14999
+281,Vivo,X60 Pro 256GB,12,32,48,Qualcomm Snapdragon 870,4200,7,44999
+282,Vivo,X60 Pro 512GB,12,32,48,Qualcomm Snapdragon 870,4200,7,49999
+283,Vivo,V20 Pro 128GB,8,44,64,Qualcomm Snapdragon 765G,4000,6,25999
+284,Vivo,V20 Pro 256GB,8,44,64,Qualcomm Snapdragon 765G,4000,6,29999
+285,Vivo,Y75 5G 128GB,8,16,50,MediaTek Dimensity 700,5000,7,21999
+286,Vivo,Y75 5G 256GB,8,16,50,MediaTek Dimensity 700,5000,7,25999
+287,Vivo,Y53s 128GB,6,16,64,MediaTek Helio G80,5000,7,16999
+288,Vivo,Y53s 64GB,6,16,64,MediaTek Helio G80,5000,7,13999
+289,Vivo,V15 Pro 128GB,6,32,48,Qualcomm Snapdragon 675,3700,6,25999
+290,Vivo,V15 Pro 256GB,6,32,48,Qualcomm Snapdragon 675,3700,6,29999
+291,Vivo,X70 Pro 128GB,8,32,50,MediaTek Dimensity 1200,4450,7,39999
+292,Vivo,X70 Pro 256GB,8,32,50,MediaTek Dimensity 1200,4450,7,44999
+293,Vivo,T1 5G 128GB,6,16,50,Qualcomm Snapdragon 695,5000,7,17999
+294,Vivo,T1 5G 256GB,8,16,50,Qualcomm Snapdragon 695,5000,7,21999
+295,Vivo,X30 Pro 128GB,8,32,64,Qualcomm Snapdragon 855,4200,6,47999
+296,Vivo,X30 Pro 256GB,8,32,64,Qualcomm Snapdragon 855,4200,6,54999
+297,Vivo,V27 128GB,8,50,50,MediaTek Dimensity 8200,4600,7,29999
+298,Vivo,V27 256GB,8,50,50,MediaTek Dimensity 8200,4600,7,32999
+299,Vivo,V27 Pro 128GB,8,50,50,MediaTek Dimensity 8200,4600,7,34999
+300,Vivo,V27 Pro 256GB,8,50,50,MediaTek Dimensity 8200,4600,7,37999
+301,Vivo,V25 Pro 128GB,8,32,64,MediaTek Dimensity 1300,4830,7,25999
+302,Vivo,V25 Pro 256GB,8,32,64,MediaTek Dimensity 1300,4830,7,29999
+303,Vivo,X90 Pro 256GB,12,32,50,MediaTek Dimensity 9200,4870,7,69999
+304,Vivo,X90 Pro 512GB,12,32,50,MediaTek Dimensity 9200,4870,7,79999
+305,Vivo,Y100 128GB,8,16,64,MediaTek Dimensity 900,4500,6,19999
+306,Vivo,Y100 256GB,8,16,64,MediaTek Dimensity 900,4500,6,22999
+307,Vivo,T2 Series 128GB,8,16,64,Qualcomm Snapdragon 695,4500,6,15999
+308,Vivo,T2 Series 256GB,8,16,64,Qualcomm Snapdragon 695,4500,6,18999
+309,Vivo,V23 5G 128GB,8,50,64,MediaTek Dimensity 920,4200,6,27999
+310,Vivo,V23 5G 256GB,8,50,64,MediaTek Dimensity 920,4200,6,32999
+311,Vivo,X80 256GB,12,32,50,MediaTek Dimensity 9000,4700,7,59999
+312,Vivo,X80 512GB,12,32,50,MediaTek Dimensity 9000,4700,7,69999
+313,Vivo,Y21 128GB,4,8,13,MediaTek Helio P35,5000,7,12999
+314,Vivo,Y21 64GB,4,8,13,MediaTek Helio P35,5000,7,9999
+315,Vivo,Pad 128GB,6,8,13,Snapdragon 870,8040,11,34999
+316,Vivo,Pad 2 256GB,8,8,50,MediaTek Dimensity 1200,8040,11,39999
+317,Vivo,Pad Air 128GB,6,8,13,Snapdragon 870,8040,10,31999
+318,Vivo,Pad 3 128GB,6,8,13,Snapdragon 750G,8040,11,34999
+319,Vivo,Pad 3 Pro 256GB,8,8,50,Snapdragon 888,8040,12,45999
+320,Vivo,Pad 4 Pro 256GB,8,8,50,MediaTek Dimensity 9000,8040,13,49999
+321,iQOO,Pad 128GB,6,8,13,Snapdragon 870,8040,11,37999
+322,iQOO,Pad 2 256GB,8,8,50,Snapdragon 888,8040,12,43999
+323,iQOO,Pad 2 Pro 256GB,8,8,50,Snapdragon 8 Gen 1,8040,12,49999
+325,Oppo,Find N3 Flip 256GB,12,32,50,MediaTek Dimensity 9200,4300,7,109999
+326,Oppo,Find X8 Pro 256GB,12,32,50,Snapdragon 8 Gen 2,5000,7,139999
+327,Oppo,Find X8 256GB,8,32,50,Snapdragon 8 Gen 2,4800,7,119999
+328,Oppo,Reno13 F 4G 256GB,8,32,50,MediaTek Helio G100,5800,7,44999
+329,Oppo,Reno13 F 256GB,8,32,50,MediaTek Helio G100,5800,7,44999
+330,Oppo,Reno13 Pro 512GB,12,50,50,MediaTek Dimensity 8350,5800,7,69999
+331,Oppo,Reno13 256GB,12,50,50,MediaTek Dimensity 8350,5600,7,54999
+332,Oppo,Reno12 F 4G 256GB,8,32,50,Snapdragon 685,5000,7,39999
+333,Oppo,Reno12 F 256GB,8,32,50,Snapdragon 685,5000,7,39999
+334,Oppo,Reno12 Pro 512GB,12,32,50,MediaTek Dimensity 8200,4600,7,64999
+335,Oppo,Reno12 256GB,8,32,50,MediaTek Dimensity 7050,5000,7,49999
+336,Oppo,Reno11 F 256GB,8,32,64,MediaTek Dimensity 7050,5000,7,44999
+337,Oppo,Reno11 Pro 512GB,12,32,50,MediaTek Dimensity 8200,4600,7,59999
+338,Oppo,A5 Pro 256GB,8,16,50,Dimensity 7300,6000,7,49999
+339,Oppo,A5 Pro 512GB,12,16,50,Dimensity 7300,6000,7,54999
+340,Oppo,A80 256GB,8,8,50,Dimensity 6300,5100,7,44999
+341,Oppo,A3 4G 128GB,4,5,50,Snapdragon 6s 4G Gen 1,5000,7,34999
+342,Oppo,A3x 4G 128GB,4,8,8,Snapdragon 6s 4G Gen 1,5100,7,36999
+343,Oppo,A3x 4G 256GB,6,8,8,Snapdragon 6s 4G Gen 1,5100,7,39999
+344,Oppo,A3 128GB,4,5,50,Snapdragon 6s 4G Gen 1,5000,7,34999
+345,Oppo,A3x 128GB,4,8,8,Snapdragon 6s 4G Gen 1,5100,7,36999
+346,Oppo,A3x 256GB,6,8,8,Snapdragon 6s 4G Gen 1,5100,7,39999
+347,Oppo,A3 128GB,4,5,50,Snapdragon 6s 4G Gen 1,5000,7,34999
+348,Oppo,A60 128GB,8,8,50,Snapdragon 680 4G,5000,7,39999
+349,Oppo,A60 256GB,8,8,50,Snapdragon 680 4G,5000,7,42999
+350,Oppo,K12 Plus 256GB,8,16,50,Snapdragon 7 Gen 3,6400,7,59999
+351,Oppo,K12 Plus 512GB,12,16,50,Snapdragon 7 Gen 3,6400,7,64999
+352,Oppo,F27 128GB,8,32,64,Dimensity 7050,5000,7,44999
+353,Oppo,F27 256GB,8,32,64,Dimensity 7050,5000,7,47999
+354,Oppo,F27 Pro+ 256GB,8,32,64,Dimensity 7050,5000,7,49999
+355,Oppo,F27 Pro+ 512GB,12,32,64,Dimensity 7050,5000,7,54999
+356,Oppo,F25 Pro 128GB,8,32,64,Snapdragon 778G,4500,7,42999
+357,Oppo,F25 Pro 256GB,8,32,64,Snapdragon 778G,4500,7,44999
+358,Oppo,Pad 3 128GB,8,8,13,Dimensity 8350,9510,12,54999
+359,Oppo,Pad 3 256GB,12,8,13,Dimensity 8350,9510,12,59999
+360,Oppo,Pad 3 Pro 256GB,12,8,13,Snapdragon 8 Gen 3,9510,12,64999
+361,Oppo,Pad 3 Pro 512GB,16,8,13,Snapdragon 8 Gen 3,9510,12,69999
+362,Oppo,Pad Neo 128GB,6,8,13,Snapdragon 870,8360,11,44999
+363,Oppo,Pad Neo 256GB,8,8,13,Snapdragon 870,8360,11,49999
+364,Oppo,Find X7 Ultra 256GB,12,32,50,Snapdragon 8 Gen 3,5000,7,109999
+365,Oppo,Find X7 Ultra 512GB,16,32,50,Snapdragon 8 Gen 3,5000,7,119999
+366,Oppo,Find X7 256GB,12,32,50,Dimensity 9300,5000,7,99999
+367,Oppo,Find X7 512GB,16,32,50,Dimensity 9300,5000,7,109999
+368,Oppo,Find X6 Pro 256GB,12,32,50,Snapdragon 8 Gen 2,5000,7,94999
+369,Oppo,Find X6 Pro 512GB,16,32,50,Snapdragon 8 Gen 2,5000,7,104999
+370,Oppo,Find X6 256GB,12,32,50,Dimensity 9200,4800,7,84999
+371,Oppo,Find X6 512GB,16,32,50,Dimensity 9200,4800,7,94999
+372,Oppo,Find X5 Pro 256GB,12,32,50,Snapdragon 8 Gen 1,5000,7,89999
+373,Oppo,Find X5 Pro 512GB,16,32,50,Snapdragon 8 Gen 1,5000,7,99999
+374,Oppo,Find X5 256GB,8,32,50,Snapdragon 888,4800,7,79999
+375,Oppo,Find N2 Flip 256GB,8,32,50,Dimensity 9000+,4300,7,84999
+376,Oppo,Find N2 Flip 512GB,12,32,50,Dimensity 9000+,4300,7,94999
+377,Oppo,Find N2 256GB,12,32,50,Snapdragon 8+ Gen 1,4520,7,99999
+378,Oppo,Reno10 5G 128GB,8,32,64,Dimensity 7050,5000,7,38999
+379,Oppo,Reno10 5G 256GB,8,32,64,Dimensity 7050,5000,7,42999
+380,Oppo,Reno10 Pro 5G 256GB,12,32,50,Snapdragon 778G,4600,7,44999
+381,Oppo,Reno10 Pro+ 5G 256GB,16,32,50,Snapdragon 8+ Gen 1,4700,7,54999
+382,Oppo,Reno9 5G 128GB,8,32,64,Snapdragon 778G,4500,7,32999
+383,Oppo,Reno9 5G 256GB,12,32,64,Snapdragon 778G,4500,7,36999
+384,Oppo,Reno9 Pro 5G 256GB,16,32,50,Dimensity 8100,4500,7,42999
+385,Oppo,Reno9 Pro+ 5G 256GB,16,32,50,Snapdragon 8+ Gen 1,4700,7,52999
+386,Oppo,Reno8 5G 128GB,8,32,50,Dimensity 1300,4500,6,29999
+387,Oppo,Reno8 5G 256GB,12,32,50,Dimensity 1300,4500,6,34999
+388,Oppo,Reno8 Pro 5G 256GB,12,32,50,Dimensity 8100,4500,7,42999
+389,Oppo,Reno8 Pro+ 5G 256GB,12,32,50,Dimensity 8100,4500,7,46999
+390,Oppo,Reno7 5G 128GB,8,32,64,Dimensity 900,4500,6,28999
+391,Oppo,Reno7 5G 256GB,12,32,64,Dimensity 900,4500,6,32999
+392,Oppo,Reno7 Pro 5G 256GB,12,32,50,Dimensity 1200,4500,7,39999
+393,Oppo,Reno6 5G 128GB,8,32,64,Dimensity 900,4300,6,29999
+394,Oppo,Reno6 5G 256GB,12,32,64,Dimensity 900,4300,6,32999
+395,Oppo,Reno6 Pro 5G 128GB,8,32,64,Dimensity 1200,4500,7,39999
+396,Oppo,Reno6 Pro 5G 256GB,12,32,64,Dimensity 1200,4500,7,44999
+397,Oppo,Reno6 Pro+ 5G 256GB,12,32,50,Snapdragon 870,4500,7,49999
+398,Oppo,Reno5 5G 128GB,8,32,64,Snapdragon 765G,4300,6,26999
+399,Oppo,Reno5 5G 256GB,12,32,64,Snapdragon 765G,4300,6,29999
+400,Oppo,Reno5 Pro 5G 128GB,8,32,64,Dimensity 1000+,4350,7,32999
+401,Oppo,Reno5 Pro 5G 256GB,12,32,64,Dimensity 1000+,4350,7,36999
+402,Oppo,Reno5 Pro+ 5G 256GB,12,32,50,Snapdragon 865,4500,7,44999
+403,Oppo,Reno4 5G 128GB,8,32,48,Snapdragon 765G,4000,6,24999
+404,Oppo,Reno4 5G 256GB,8,32,48,Snapdragon 765G,4000,6,26999
+405,Oppo,Reno4 Pro 5G 256GB,12,32,48,Snapdragon 765G,4000,7,39999
+406,Oppo,Reno3 5G 128GB,8,32,64,Dimensity 1000L,4025,6,22999
+407,Oppo,Reno3 5G 256GB,12,32,64,Dimensity 1000L,4025,6,26999
+408,Oppo,Reno3 Pro 5G 256GB,12,32,48,Snapdragon 765G,4025,6,34999
+409,Oppo,A59 5G 128GB,6,8,13,MediaTek Dimensity 6020,5000,7,14999
+410,Oppo,A59 5G 256GB,8,8,13,MediaTek Dimensity 6020,5000,7,16999
+411,Oppo,A58 5G 256GB,8,8,50,MediaTek Dimensity 700,5000,7,19000
+412,Oppo,A57 5G 128GB,6,8,13,MediaTek Dimensity 810,5000,7,15999
+413,Oppo,A56 5G 128GB,6,8,13,MediaTek Dimensity 700,5000,6,14999
+414,Oppo,A55 5G 128GB,6,8,13,MediaTek Dimensity 700,5000,6,13999
+415,Oppo,A54 5G 128GB,6,16,48,Qualcomm Snapdragon 480,5000,6,15999
+416,Oppo,A53 5G 128GB,4,8,16,MediaTek Dimensity 720,4040,6,12999
+417,Oppo,A52 5G 128GB,4,8,12,MediaTek Dimensity 720,4000,6,11999
+418,Oppo,A51 5G 128GB,4,8,13,MediaTek Dimensity 700,4000,6,10999
+419,Oppo,A50 5G 128GB,4,8,13,MediaTek Dimensity 700,4000,6,9999
+420,Oppo,A49 5G 128GB,4,8,13,MediaTek Dimensity 700,4000,6,8999
+421,Oppo,A40 128GB,4,5,50,Qualcomm Snapdragon 6s Gen 1,5100,7,19999
+422,Oppo,A40 256GB,6,5,50,Qualcomm Snapdragon 6s Gen 1,5100,7,22999
+423,Oppo,K11x 128GB,8,16,108,Qualcomm Snapdragon 695,5000,7,18000
+424,Oppo,K11x 256GB,12,16,108,Qualcomm Snapdragon 695,5000,7,20000
+425,Oppo,K10x 128GB,6,16,64,Qualcomm Snapdragon 695,5000,7,16990
+426,Oppo,K10x 256GB,8,16,64,Qualcomm Snapdragon 695,5000,7,18990
+427,Oppo,K10 5G 128GB,8,16,64,MediaTek Dimensity 8000-Max,5000,7,19999
+428,Oppo,K9x 128GB,6,16,64,MediaTek Dimensity 810,5000,6,15999
+429,Oppo,K9x 256GB,8,16,64,MediaTek Dimensity 810,5000,6,17999
+430,Oppo,K9 Pro 5G 128GB,8,16,64,MediaTek Dimensity 1200,4500,6,24999
+431,Oppo,K9 Pro 5G 256GB,12,16,64,MediaTek Dimensity 1200,4500,6,27999
+432,Oppo,K9 5G 128GB,8,32,64,Qualcomm Snapdragon 768G,4300,6,22999
+433,Oppo,K9 5G 256GB,8,32,64,Qualcomm Snapdragon 768G,4300,6,24999
+434,Oppo,K7x 128GB,6,16,48,MediaTek Dimensity 720,5000,6,14999
+435,Oppo,K7 5G 128GB,8,32,48,Qualcomm Snapdragon 765G,4025,6,19999
+436,Oppo,K7 5G 256GB,8,32,48,Qualcomm Snapdragon 765G,4025,6,21999
+437,Oppo,K11x 128GB,8,16,108,Qualcomm Snapdragon 695,5000,7,18000
+438,Oppo,K11x 256GB,12,16,108,Qualcomm Snapdragon 695,5000,7,20000
+439,Oppo,K11 128GB,8,16,64,Qualcomm Snapdragon 782G,5000,7,21999
+440,Oppo,K11 256GB,12,16,64,Qualcomm Snapdragon 782G,5000,7,24999
+441,Oppo,K10x 128GB,6,16,64,Qualcomm Snapdragon 695,5000,7,16990
+442,Oppo,K10x 256GB,8,16,64,Qualcomm Snapdragon 695,5000,7,18990
+443,Oppo,K10 5G 128GB,8,16,64,MediaTek Dimensity 8000-Max,5000,7,19999
+444,Oppo,K10 5G 256GB,12,16,64,MediaTek Dimensity 8000-Max,5000,7,22999
+445,Oppo,K9x 128GB,6,16,64,MediaTek Dimensity 810,5000,6,15999
+446,Oppo,K9x 256GB,8,16,64,MediaTek Dimensity 810,5000,6,17999
+447,Oppo,K9 Pro 5G 128GB,8,16,64,MediaTek Dimensity 1200,4500,6,24999
+448,Oppo,K9 Pro 5G 256GB,12,16,64,MediaTek Dimensity 1200,4500,6,27999
+449,Oppo,K9 5G 128GB,8,32,64,Qualcomm Snapdragon 768G,4300,6,22999
+450,Oppo,K9 5G 256GB,8,32,64,Qualcomm Snapdragon 768G,4300,6,24999
+451,Oppo,K7x 128GB,6,16,48,MediaTek Dimensity 720,5000,6,14999
+452,Oppo,K7 5G 128GB,8,32,48,Qualcomm Snapdragon 765G,4025,6,19999
+453,Realme,GT 7 Pro 128GB,12,16,50,Qualcomm Snapdragon 8 Elite,6500,7,59999
+454,Realme,GT 7 Pro 256GB,16,16,50,Qualcomm Snapdragon 8 Elite,6500,7,65999
+455,Realme,GT 6 128GB,8,32,50,Qualcomm Snapdragon 8s Gen 3,5500,7,37999
+456,Realme,GT 6 256GB,12,32,50,Qualcomm Snapdragon 8s Gen 3,5500,7,39999
+457,Realme,GT 6 512GB,16,32,50,Qualcomm Snapdragon 8s Gen 3,5500,7,41999
+458,Realme,GT 6T 128GB,8,32,50,Qualcomm Snapdragon 7 Plus Gen 3,5500,7,28756
+459,Realme,GT 6T 256GB,8,32,50,Qualcomm Snapdragon 7 Plus Gen 3,5500,7,30999
+460,Realme,14 Pro+ 5G 256GB,12,16,50,Qualcomm Snapdragon 7s Gen 3,6000,7,34999
+461,Realme,14 Pro+ 5G 512GB,12,16,50,Qualcomm Snapdragon 7s Gen 3,6000,7,36999
+462,Realme,14 Pro 5G 128GB,8,16,50,MediaTek Dimensity 7300 Energy,5800,7,29999
+463,Realme,14 Pro 5G 256GB,8,16,50,MediaTek Dimensity 7300 Energy,5800,7,31999
+464,Realme,14x 5G 128GB,6,16,48,Qualcomm Snapdragon 7s Gen 2,5500,7,24999
+465,Realme,14x 5G 256GB,8,16,48,Qualcomm Snapdragon 7s Gen 2,5500,7,26999
+466,Realme,13+ 5G 128GB,8,16,50,MediaTek Dimensity 7200,5000,6,22999
+467,Realme,13+ 5G 256GB,8,16,50,MediaTek Dimensity 7200,5000,6,24999
+468,Realme,13 5G 128GB,6,16,50,MediaTek Dimensity 6100+,5000,7,18999
+469,Realme,13 5G 256GB,8,16,50,MediaTek Dimensity 6100+,5000,7,20999
+470,Realme,13 Pro 5G 128GB,8,16,50,Qualcomm Snapdragon 7s Gen 2,5200,7,27999
+471,Realme,13 Pro 5G 256GB,12,16,50,Qualcomm Snapdragon 7s Gen 2,5200,7,29999
+472,Realme,13 Pro+ 5G 256GB,12,32,50,Qualcomm Snapdragon 7+ Gen 2,5500,7,34999
+473,Realme,13 Pro+ 5G 512GB,16,32,50,Qualcomm Snapdragon 7+ Gen 2,5500,7,36999
+474,Realme,P1 Speed 5G 128GB,8,16,64,MediaTek Dimensity 8100,5100,7,19999
+475,Realme,P1 Speed 5G 256GB,12,16,64,MediaTek Dimensity 8100,5100,7,21999
+476,Realme,P2 Pro 5G 256GB,12,32,50,Qualcomm Snapdragon 7+ Gen 3,5500,7,32999
+477,Realme,P2 Pro 5G 512GB,16,32,50,Qualcomm Snapdragon 7+ Gen 3,5500,7,34999
+478,Realme,P1 5G 128GB,6,16,50,MediaTek Dimensity 6100+,5000,7,16999
+479,Realme,P1 5G 256GB,8,16,50,MediaTek Dimensity 6100+,5000,7,18999
+480,Realme,P1 Pro 5G 128GB,8,16,64,Qualcomm Snapdragon 7s Gen 1,5200,7,22999
+481,Realme,P1 Pro 5G 256GB,12,16,64,Qualcomm Snapdragon 7s Gen 1,5200,7,24999
+482,Realme,Narzo 70 Turbo 5G 128GB,8,16,50,MediaTek Dimensity 810,5000,7,19999
+483,Realme,Narzo 70 Turbo 5G 256GB,8,16,50,MediaTek Dimensity 810,5000,7,21999
+484,Realme,Narzo N61 128GB,6,16,50,MediaTek Helio G99,5000,6,14999
+485,Realme,Narzo N63 128GB,6,16,50,MediaTek Helio G88,5000,6,13999
+486,Realme,Narzo N65 5G 128GB,8,16,50,MediaTek Dimensity 700,5000,7,17999
+487,Realme,Narzo 70 5G 128GB,8,16,50,MediaTek Dimensity 810,5200,7,19499
+488,Realme,C75 128GB,6,8,50,MediaTek Helio G85,5000,7,13999
+489,Realme,C75 256GB,8,8,50,MediaTek Helio G85,5000,7,15999
+490,Realme,C61 128GB,4,8,50,Unisoc T612,5000,6,11999
+491,Realme,C67 128GB,6,8,50,MediaTek Helio G88,5000,7,14999
+492,Realme,C67 256GB,8,8,50,MediaTek Helio G88,5000,7,16999
+493,Realme,C65 128GB,6,8,50,Qualcomm Snapdragon 680,5000,7,13999
+494,Realme,C65 256GB,8,8,50,Qualcomm Snapdragon 680,5000,7,15999
+495,Realme,C63 128GB,6,8,50,MediaTek Helio G85,5000,7,13499
+496,Realme,C55 128GB,6,8,64,MediaTek Helio G88,5000,7,14999
+497,Realme,C55 256GB,8,8,64,MediaTek Helio G88,5000,7,16999
+498,Realme,Note 60x 128GB,6,16,50,MediaTek Dimensity 6100+,5200,7,17999
+499,Realme,Note 60 128GB,6,16,50,MediaTek Dimensity 810,5200,7,18999
+500,Realme,Note 60 256GB,8,16,50,MediaTek Dimensity 810,5200,7,20999
+501,Realme,Note 50 128GB,6,16,50,MediaTek Helio G99,5000,6,15999
+502,Realme,GT 7 128GB,8,16,50,Qualcomm Snapdragon 8 Gen 2,5200,7,47999
+503,Realme,GT 7 256GB,12,16,50,Qualcomm Snapdragon 8 Gen 2,5200,7,53999
+504,Realme,Neo 7 128GB,8,16,64,MediaTek Dimensity 8200,5000,7,30999
+505,Realme,Neo 7 256GB,12,16,64,MediaTek Dimensity 8200,5000,7,36999
+506,Realme,P2 Pro 5G 128GB,8,16,50,MediaTek Dimensity 9200,5100,7,32999
+507,Realme,P2 Pro 5G 256GB,12,16,50,MediaTek Dimensity 9200,5100,7,38999
+508,Realme,Pad 64GB,4,8,8,MediaTek Helio G80,7100,10,19999
+509,Realme,Pad 128GB,6,8,8,MediaTek Helio G80,7100,10,22999
+510,Realme,Pad 2 128GB,6,8,8,MediaTek Helio G99,8360,12,27999
+511,Realme,Pad 2 256GB,8,8,8,MediaTek Helio G99,8360,12,31999
+512,Realme,Pad 2 Lite 64GB,4,8,8,MediaTek Helio G85,7100,10,18999
+513,Realme,Pad 2 Lite 128GB,6,8,8,MediaTek Helio G85,7100,10,20999
+514,Realme,Pad X 64GB,4,8,13,Qualcomm Snapdragon 695,8340,11,29999
+515,Realme,Pad X 128GB,6,8,13,Qualcomm Snapdragon 695,8340,11,33999
+516,Realme,Pad Mini 32GB,3,5,8,Unisoc T616,6400,9,15999
+517,Realme,Pad Mini 64GB,4,5,8,Unisoc T616,6400,9,17999
+518,Realme,Pad Slim 64GB,4,8,8,MediaTek Helio G80,7100,10,19499
+519,Realme,Pad Slim 128GB,6,8,8,MediaTek Helio G80,7100,10,21999
+520,Realme,TechLife Pad Neo 64GB,4,8,8,MediaTek Helio G85,7200,10,20999
+521,Realme,TechLife Pad Neo 128GB,6,8,8,MediaTek Helio G85,7200,10,22999
+522,Xiaomi,Xiaomi 15 Pro 256GB,12,32,50,Snapdragon 8 Elite,6100,7,89999
+523,Xiaomi,Xiaomi 15 Pro 512GB,16,32,50,Snapdragon 8 Elite,6100,7,99999
+524,Xiaomi,Xiaomi 15 Pro 1TB,16,32,50,Snapdragon 8 Elite,6100,7,109999
+525,Xiaomi,Xiaomi 15 256GB,12,32,50,Snapdragon 8 Elite,5400,6,79999
+526,Xiaomi,Xiaomi 15 512GB,16,32,50,Snapdragon 8 Elite,5400,6,89999
+527,Xiaomi,Xiaomi 14T Pro 256GB,12,32,50,Dimensity 9300+,5000,7,74999
+528,Xiaomi,Xiaomi 14T Pro 512GB,12,32,50,Dimensity 9300+,5000,7,84999
+529,Xiaomi,Xiaomi 14T Pro 1TB,12,32,50,Dimensity 9300+,5000,7,94999
+530,Xiaomi,Xiaomi 14T 256GB,12,32,50,Dimensity 8300-Ultra,5000,7,69999
+531,Xiaomi,Xiaomi 14T 512GB,12,32,50,Dimensity 8300-Ultra,5000,7,79999
+532,Xiaomi,Xiaomi 14 Pro 256GB,12,32,50,Snapdragon 8 Gen 3,5000,7,84999
+533,Xiaomi,Xiaomi 14 Pro 512GB,12,32,50,Snapdragon 8 Gen 3,5000,7,94999
+534,Xiaomi,Xiaomi 14 256GB,12,32,50,Snapdragon 8 Gen 3,4610,6,74999
+535,Xiaomi,Xiaomi 14 512GB,12,32,50,Snapdragon 8 Gen 3,4610,6,84999
+539,Xiaomi,Redmi Note 14 Pro 5G 128GB,8,16,108,MediaTek Dimensity 7300-Ultra,5500,7,27999
+540,Xiaomi,Redmi Note 14 Pro 5G 256GB,12,16,108,MediaTek Dimensity 7300-Ultra,5500,7,30999
+541,Xiaomi,Redmi Note 14 Pro 4G 128GB,6,16,108,Qualcomm Snapdragon 732G,5000,7,24999
+542,Xiaomi,Redmi Note 14 Pro 4G 256GB,8,16,108,Qualcomm Snapdragon 732G,5000,7,27999
+543,Xiaomi,Redmi Note 14 5G 128GB,6,16,50,MediaTek Dimensity 7025-Ultra,5000,7,21999
+544,Xiaomi,Redmi Note 14 5G 256GB,8,16,50,MediaTek Dimensity 7025-Ultra,5000,7,24999
+545,Xiaomi,Redmi Note 14 4G 128GB,4,16,50,Qualcomm Snapdragon 680,5000,7,18999
+546,Xiaomi,Redmi Note 14 4G 256GB,6,16,50,Qualcomm Snapdragon 680,5000,7,21999
+547,Xiaomi,Redmi 14C 5G 64GB,4,8,50,MediaTek Dimensity 700,5000,6,14999
+548,Xiaomi,Redmi 14C 5G 128GB,6,8,50,MediaTek Dimensity 700,5000,6,16999
+549,Lenovo,Legion Y70 128GB,8,16,50,Snapdragon 8+ Gen 1,5100,7,49999
+550,Lenovo,Legion Y70 256GB,12,16,50,Snapdragon 8+ Gen 1,5100,7,54999
+551,Lenovo,Legion Y70 512GB,16,16,50,Snapdragon 8+ Gen 1,5100,7,59999
+552,Lenovo,K14 Plus 64GB,4,8,48,Unisoc T700,5000,6,10999
+553,Lenovo,K14 Plus 128GB,6,8,48,Unisoc T700,5000,6,12999
+554,Lenovo,K13 Pro 128GB,6,16,64,Snapdragon 662,5000,7,14999
+555,Lenovo,K13 32GB,2,5,13,Unisoc SC9863A,5000,7,7499
+556,Lenovo,K13 Note 64GB,4,8,48,Snapdragon 460,5000,6,11999
+557,Lenovo,K10 Plus 64GB,4,16,13,Snapdragon 632,4050,6,10999
+558,Lenovo,A6 Note 32GB,3,5,13,Helio P22,4000,6,9999
+559,Lenovo,K10 Note 64GB,4,16,16,Snapdragon 710,4050,6,13999
+560,Lenovo,K10 Note 128GB,6,16,16,Snapdragon 710,4050,6,15999
+561,Lenovo,Z6 Pro 128GB,6,32,48,Snapdragon 855,4000,6,39999
+562,Lenovo,Z6 Pro 256GB,8,32,48,Snapdragon 855,4000,6,44999
+563,Lenovo,Z5 Pro 64GB,6,16,16,Snapdragon 710,3350,6,21400
+564,Motorola,Edge 50 Fusion 128GB,8,32,50,Snapdragon 7 Gen 1,5000,7,29999
+565,Motorola,Edge 50 Fusion 256GB,12,32,50,Snapdragon 7 Gen 1,5000,7,34999
+566,Motorola,Edge 50 Pro 128GB,8,50,50,Snapdragon 7 Gen 3,4500,7,34999
+567,Motorola,Edge 50 Pro 256GB,12,50,50,Snapdragon 7 Gen 3,4500,7,39999
+568,Motorola,Razr 128GB,8,32,50,Snapdragon 8+ Gen 1,3500,7,59999
+569,Motorola,Razr 256GB,12,32,50,Snapdragon 8+ Gen 1,3500,7,64999
+570,Motorola,G84 5G 128GB,8,16,50,Snapdragon 695,5000,6,19999
+571,Motorola,G84 5G 256GB,12,16,50,Snapdragon 695,5000,6,22999
+572,Motorola,Moto G Stylus 64GB,4,16,50,MediaTek Helio G88,5000,7,21999
+573,Motorola,Moto G Stylus 128GB,6,16,50,MediaTek Helio G88,5000,7,24999
+574,Motorola,One Vision 3 128GB,6,25,48,Exynos 9609,3500,6,19999
+575,Motorola,One Vision 3 256GB,8,25,48,Exynos 9609,3500,6,22999
+576,Motorola,Edge 50 Lite 128GB,6,32,64,Snapdragon 695,5000,7,27999
+577,Motorola,Edge 50 Lite 256GB,8,32,64,Snapdragon 695,5000,7,29999
+578,Motorola,Moto E40 Plus 64GB,4,8,48,Unisoc T700,5000,6,11999
+579,Motorola,Moto E40 Plus 128GB,6,8,48,Unisoc T700,5000,6,13999
+580,Motorola,Moto G Power 64GB,4,16,50,Snapdragon 662,5000,7,17999
+581,Motorola,Moto G Power 128GB,6,16,50,Snapdragon 662,5000,7,19999
+582,Motorola,Moto G Play 32GB,3,5,13,MediaTek Helio G25,5000,6,9999
+583,Motorola,Moto G Play 64GB,4,5,13,MediaTek Helio G25,5000,6,11999
+584,Motorola,Moto G75 5G 128GB,8,16,50,Snapdragon 6 Gen 3,5000,7,34999
+585,Motorola,Moto G75 5G 256GB,8,16,50,Snapdragon 6 Gen 3,5000,7,39999
+586,Motorola,Moto S50 128GB,8,32,64,MediaTek Dimensity 8100,4500,7,29999
+587,Motorola,Moto S50 256GB,12,32,64,MediaTek Dimensity 8100,4500,7,34999
+588,Motorola,Edge 50 Neo 256GB,8,32,50,MediaTek Dimensity 7300,4310,6,39999
+589,Motorola,Edge 50 Neo 512GB,12,32,50,MediaTek Dimensity 7300,4310,6,44999
+590,Motorola,Moto G55 128GB,8,16,50,MediaTek Dimensity 7025,5000,6,26999
+591,Motorola,Moto G55 256GB,8,16,50,MediaTek Dimensity 7025,5000,6,29999
+592,Motorola,Moto G35 128GB,4,16,50,Unisoc T760,5000,7,18999
+593,Motorola,Moto G35 256GB,8,16,50,Unisoc T760,5000,7,22999
+594,Motorola,Moto G45 128GB,6,16,50,Snapdragon 6s Gen 3,5000,6,22999
+595,Motorola,Moto G45 256GB,8,16,50,Snapdragon 6s Gen 3,5000,6,26999
+596,Motorola,Edge 50 256GB,8,32,50,Snapdragon 7s Gen 2,4700,7,44999
+597,Motorola,Edge 50 512GB,12,32,50,Snapdragon 7s Gen 2,4700,7,49999
+598,Motorola,Razr 50 Ultra 512GB,12,32,50,Snapdragon 8+ Gen 1,4000,7,99999
+599,Motorola,Razr 50 256GB,8,32,50,Snapdragon 7 Gen 1,3800,7,79999
+600,Motorola,Moto G85 128GB,8,32,50,Snapdragon 6s Gen 3,5000,7,29999
+601,Motorola,Moto G85 256GB,12,32,50,Snapdragon 6s Gen 3,5000,7,34999
+602,Motorola,S50 Neo 256GB,8,32,50,MediaTek Dimensity 7200,4300,6,26999
+603,Motorola,S50 Neo 512GB,12,32,50,MediaTek Dimensity 7200,4300,6,29999
+604,Motorola,Moto E14 64GB,4,8,13,Unisoc T606,5000,6,11999
+605,Motorola,Moto E14 128GB,4,8,13,Unisoc T606,5000,6,13999
+606,Motorola,Edge 256GB,8,32,50,Snapdragon 7s Gen 2,4700,7,44999
+607,Motorola,Edge 512GB,12,32,50,Snapdragon 7s Gen 2,4700,7,49999
+609,Motorola,Moto G Stylus 5G 256GB,6,16,50,Snapdragon 6 Gen 1,5000,7,26999
+610,Motorola,Moto G Stylus 5G 512GB,8,16,50,Snapdragon 6 Gen 1,5000,7,29999
+612,Motorola,Edge 30 Fusion 128GB,8,32,50,Snapdragon 888+ 5G,4400,7,49999
+613,Motorola,Edge 30 Fusion 256GB,12,32,50,Snapdragon 888+ 5G,4400,7,54999
+614,Motorola,Edge 30 Neo 128GB,6,32,64,Snapdragon 695 5G,4020,6,34999
+615,Motorola,Edge 30 Neo 256GB,8,32,64,Snapdragon 695 5G,4020,6,39999
+616,Motorola,Moto G82 5G 128GB,6,16,50,Snapdragon 695 5G,5000,7,24999
+617,Motorola,Moto G82 5G 256GB,8,16,50,Snapdragon 695 5G,5000,7,29999
+618,Motorola,Moto G62 5G 128GB,4,16,50,Snapdragon 480+ 5G,5000,6,19999
+619,Motorola,Moto G62 5G 256GB,6,16,50,Snapdragon 480+ 5G,5000,6,24999
+620,Motorola,Moto G42 128GB,4,16,50,Snapdragon 680 4G,5000,6,16999
+621,Motorola,Moto G32 128GB,4,16,50,Snapdragon 680 4G,5000,6,14999
+622,Motorola,Moto E32s 64GB,3,8,16,MediaTek Helio G37,5000,6,11999
+623,Motorola,Moto E22i 32GB,2,5,16,MediaTek Helio G37,4020,6,9999
+624,Motorola,Moto E22 64GB,4,5,16,MediaTek Helio G37,4020,6,10999
+625,Motorola,Moto G22 64GB,4,16,50,MediaTek Helio G37,5000,6,12999
+626,Huawei,P50,8,13,50,Snapdragon 888 4G,4100,6,59999
+627,Huawei,P50 Pro,8,13,50,Snapdragon 888 4G,4360,7,79999
+628,Huawei,P50 Pocket,8,11,40,Snapdragon 888 4G,4000,7,129999
+629,Huawei,Mate 40E,8,13,64,Kirin 990E 5G,4200,6,69999
+631,Huawei,Nova 9,8,32,50,Snapdragon 778G 4G,4300,7,37999
+633,Huawei,P50E,8,13,50,Snapdragon 778G 4G,4100,6,54999
+635,Huawei,Mate 50,8,13,50,Snapdragon 8+ Gen 1 4G,4460,7,84999
+636,Huawei,Mate 50 Pro,8,13,50,Snapdragon 8+ Gen 1 4G,4700,7,99999
+637,Huawei,Nova 10,8,60,50,Snapdragon 778G 4G,4000,7,39999
+639,Huawei,Nova 10 SE,8,16,108,Snapdragon 680 4G,4500,7,34999
+640,Huawei,P60,8,13,48,Snapdragon 8+ Gen 1 4G,4815,7,84999
+641,Huawei,P60 Pro,8,13,48,Snapdragon 8+ Gen 1 4G,4815,7,99999
+642,Huawei,P60 Art,8,13,48,Snapdragon 8+ Gen 1 4G,5100,7,119999
+644,Huawei,Mate 60,12,13,50,Kirin 9000S,4750,7,109999
+645,Huawei,Mate 60 Pro,12,13,50,Kirin 9000S,5000,7,129999
+646,Huawei,Mate 60 Pro+,12,13,50,Kirin 9000S,5200,7,149999
+647,Huawei,Nova 11,8,60,50,Snapdragon 778G 4G,4500,7,44999
+648,Huawei,Nova 11 Pro,8,60,50,Snapdragon 778G 4G,4500,7,54999
+649,Huawei,Nova 11 Ultra,12,60,50,Snapdragon 778G 4G,4500,7,64999
+650,Huawei,Pura 70,12,13,50,Kirin 9010,4900,7,84999
+651,Huawei,Pura 70 Pro,12,13,50,Kirin 9010,5050,7,99999
+652,Huawei,Pura 70 Pro+,12,13,50,Kirin 9010,5050,7,114999
+653,Huawei,Pura 70 Ultra,16,13,50,Kirin 9010,5200,7,129999
+654,Huawei,Mate 70,12,13,50,Kirin 9010,4900,7,89999
+655,Huawei,Mate 70 Pro,12,13,50,Kirin 9010,5000,7,104999
+656,Huawei,Mate 70 Pro+,12,13,50,Kirin 9010,5000,7,119999
+658,Huawei,Nova 12,8,60,50,Kirin 9000S,4500,7,44999
+659,Huawei,Nova 12 Pro,8,60,50,Kirin 9000S,4500,7,54999
+662,Huawei,Nova 13 256GB,8,50,50,Kirin 9000S,4600,7,47999
+663,Huawei,Nova 13 512GB,8,50,50,Kirin 9000S,4600,7,54999
+664,Huawei,Nova 13 Pro 256GB,8,60,50,Kirin 9000S,4600,7,59999
+665,Huawei,Nova 13 Pro 512GB,8,60,50,Kirin 9000S,4600,7,67999
+666,Nokia,G42 5G 128GB,4,8,50,Snapdragon 480+,5000,7,18999
+667,Nokia,G20 64GB,4,8,48,MediaTek G35,5050,7,12499
+668,Nokia,G20 128GB,4,8,48,MediaTek G35,5050,7,13999
+669,Nokia,C32 64GB,3,8,50,Unisoc SC9863A,5000,7,9999
+670,Nokia,C32 128GB,4,8,50,Unisoc SC9863A,5000,7,10999
+671,Nokia,G21 64GB,4,8,50,Unisoc T606,5050,6,11999
+672,Nokia,G21 128GB,6,8,50,Unisoc T606,5050,6,13999
+673,Nokia,C22 64GB,2,8,13,Unisoc SC9863A,5000,6,8499
+674,Nokia,C22 128GB,3,8,13,Unisoc SC9863A,5000,6,9499
+675,Nokia,G400 128GB,6,16,48,Snapdragon 480,5000,7,22999
+676,Sony,Xperia 1 IV 256GB,12,12,12,Snapdragon 8 Gen 1,5000,6,119999
+677,Sony,Xperia 5 IV 128GB,8,12,12,Snapdragon 8 Gen 1,5000,6,89999
+678,Sony,Xperia 10 IV 128GB,6,8,12,Snapdragon 695,5000,6,49999
+679,Sony,Xperia 1 V 256GB,12,12,48,Snapdragon 8 Gen 2,5000,6,124999
+680,Sony,Xperia 5 V 128GB,8,12,48,Snapdragon 8 Gen 2,5000,6,94999
+681,Sony,Xperia 10 V 128GB,6,8,48,Snapdragon 695,5000,6,54999
+682,Sony,Xperia 1 VI 256GB,12,12,48,Snapdragon 8 Gen 3,5000,6,129999
+683,Sony,Xperia 5 VI 128GB,8,12,48,Snapdragon 8 Gen 3,5000,6,99999
+684,Sony,Xperia 10 VI 128GB,6,8,48,Snapdragon 7 Gen 1,5000,6,59999
+685,Nokia,T21,4,8,8,Unisoc T612,8200,10,17999
+686,Huawei,MatePad Pro 12.2 512GB,12,16,13,Kirin 9000S,10100,12,49990
+687,Huawei,MatePad Pro 13.2 512GB,12,16,13,Kirin 9000S,10100,13,58590
+688,Google,Pixel 3a 64GB,4,8,12,Snapdragon 670,3000,6,39999
+689,Google,Pixel 3a XL 64GB,4,8,12,Snapdragon 670,3700,6,44999
+690,Google,Pixel 4 64GB,6,8,12,Snapdragon 855,2800,6,59999
+691,Google,Pixel 4 XL 64GB,6,8,12,Snapdragon 855,3700,6,69999
+692,Google,Pixel 4a 128GB,6,8,12,Snapdragon 730G,3140,6,31999
+693,Google,Pixel 4a 5G 128GB,6,8,12,Snapdragon 765G,3885,6,37999
+694,Google,Pixel 5 128GB,8,8,12,Snapdragon 765G,4080,6,49999
+695,Google,Pixel 5a 128GB,6,8,12,Snapdragon 765G,4680,6,42999
+696,Google,Pixel 6 128GB,8,8,50,Google Tensor,4614,6,59999
+697,Google,Pixel 6 Pro 256GB,12,11,50,Google Tensor,5003,7,79999
+698,Google,Pixel 6a 128GB,6,8,12,Google Tensor,4410,6,43999
+699,Google,Pixel 7 128GB,8,11,50,Google Tensor G2,4355,6,64999
+700,Google,Pixel 7 Pro 256GB,12,11,50,Google Tensor G2,5000,7,89999
+701,Google,Pixel 7a 128GB,8,11,64,Google Tensor G2,4385,6,44999
+702,Google,Pixel 8 128GB,8,10,50,Google Tensor G3,4575,6,69999
+703,Google,Pixel 8 Pro 256GB,12,10,50,Google Tensor G3,5050,7,99999
+704,Google,Pixel 8a 128GB,8,10,64,Google Tensor G3,4385,6,49999
+705,Google,Pixel 9 128GB,8,11,50,Google Tensor G4,4600,6,74999
+706,Google,Pixel 9 Pro 256GB,12,11,50,Google Tensor G4,5050,7,109999
+707,Google,Pixel 9 Pro XL 512GB,16,11,50,Google Tensor G4,5250,7,129999
+709,Tecno,Spark Go 1S 64GB,4,8,13,MediaTek Helio A22,5000,7,9999
+710,Tecno,Megapad 11 256GB,8,13,50,MediaTek G99,8000,11,29999
+711,Tecno,Pop 9 4G 64GB,3,5,8,Unisoc SC9863A,5000,7,7499
+712,Tecno,Megapad 128GB,6,12,50,MediaTek Helio G80,7500,11,24999
+713,Tecno,Camon 30S 256GB,8,32,50,MediaTek Dimensity 810,5200,7,39999
+714,Tecno,Spark 30C 5G 128GB,6,16,50,MediaTek Dimensity 6100+,5000,7,14999
+715,Tecno,Spark 30 5G 128GB,6,16,50,MediaTek Dimensity 6020,5000,7,16999
+716,Tecno,Pop 9 64GB,3,5,8,Unisoc SC9832E,5000,7,6999
+717,Tecno,Spark 30 Pro 256GB,8,32,50,MediaTek Helio G99,5200,7,19999
+718,Tecno,Spark 30 128GB,4,16,50,MediaTek Helio G85,5000,7,12999
+720,Tecno,Phantom V Flip2 256GB,8,32,50,MediaTek Dimensity 8050,4300,7,79999
+721,Tecno,Pova 6 Neo 5G 256GB,8,16,50,MediaTek Dimensity 810,6000,7,29999
+722,Tecno,Spark 30C 128GB,4,16,50,MediaTek Helio G85,5000,7,11999
+723,Tecno,Spark Go 1 64GB,3,5,8,Unisoc SC9863A,5000,7,7499
+724,Tecno,Camon 30S Pro 512GB,12,50,108,MediaTek Dimensity 9200,5200,7,79999
+725,Tecno,Spark 20P 128GB,4,16,50,MediaTek Helio G85,5000,7,13999
+726,Tecno,Spark 20 Pro 5G 256GB,8,32,50,MediaTek Dimensity 810,5200,7,24999
+727,Tecno,Pova 6 Neo 256GB,8,16,50,MediaTek Helio G99,6000,7,22999
+728,Tecno,Camon 30 Premier 512GB,12,50,108,MediaTek Dimensity 9200,5200,7,89999
+729,Tecno,Camon 30 Pro 512GB,12,50,64,MediaTek Dimensity 8200,5200,7,64999
+730,Tecno,Camon 30 5G 256GB,8,32,50,MediaTek Dimensity 810,5000,7,39999
+731,Tecno,Camon 30 128GB,6,32,50,MediaTek Helio G99,5000,7,29999
+732,Tecno,Pova 6 Pro 512GB,12,32,64,MediaTek Dimensity 8100,6000,7,79999
+733,Tecno,Spark 20 Pro+ 256GB,8,32,50,MediaTek Helio G99,5200,7,19999
+734,Tecno,Spark 20 Pro 128GB,6,16,50,MediaTek Helio G85,5000,7,14999
+735,Tecno,Spark 20 128GB,4,16,50,MediaTek Helio G85,5000,7,12999
+736,Tecno,Spark 20C 128GB,4,16,50,MediaTek Helio G85,5000,7,11999
+737,Tecno,Spark Go 2024 64GB,3,5,8,Unisoc SC9863A,5000,7,7499
+738,Tecno,Pop 8 64GB,3,5,8,Unisoc SC9832E,5000,7,6999
+739,Tecno,Camon 20s Pro 5G 512GB,12,50,108,MediaTek Dimensity 9200,5200,7,79999
+740,Tecno,Camon 20s Pro 256GB,12,50,108,MediaTek Dimensity 810,5200,7,59999
+741,Tecno,Camon 20s 256GB,8,32,50,MediaTek Helio G99,5000,7,34999
+742,Tecno,Camon 20 Premier 512GB,12,50,108,MediaTek Dimensity 8200,5200,7,74999
+743,Tecno,Camon 20 Pro 5G 256GB,8,32,50,MediaTek Dimensity 810,5000,7,39999
+744,Tecno,Camon 20 Pro 128GB,6,32,50,MediaTek Helio G99,5000,7,29999
+745,Tecno,Camon 20 128GB,6,32,50,MediaTek Helio G99,5000,7,29999
+746,Tecno,Pova 5G 512GB,8,32,50,MediaTek Dimensity 900,6000,7,54999
+747,Tecno,Pova 5 256GB,8,16,50,MediaTek Helio G99,6000,7,24999
+748,Infinix,Xpad,6,8,13,MediaTek Helio G99,7000,10,21999
+749,Infinix,Xpad 5G,8,16,50,MediaTek Dimensity 810,8000,10,29999
+750,Infinix,Xpad Lite,4,5,8,Unisoc T606,6000,10,14999
+751,Infinix,Xpad Pro,12,32,50,MediaTek Dimensity 9200,9000,11,39999
+752,Infinix,Hot 50,6,8,50,MediaTek Helio G85,5000,7,14999
+753,Infinix,Hot 50i,4,8,50,Unisoc T606,5000,7,12499
+754,Infinix,Hot 50 5G,8,16,50,MediaTek Dimensity 810,5200,7,18999
+755,Infinix,Hot 50 Pro,8,16,50,MediaTek Helio G99,5000,7,17999
+756,Infinix,Hot 50 Pro+,12,32,108,MediaTek Dimensity 9200,5300,7,24999
+757,Infinix,GT 20 Pro,12,32,108,MediaTek Dimensity 8200,5500,7,32999
+758,Infinix,Note 40X 5G,8,32,108,MediaTek Dimensity 7200,5200,7,23999
+759,Infinix,Note 40S,8,32,50,MediaTek Helio G99,5000,7,16999
+760,Infinix,Note 40 5G,8,32,108,MediaTek Dimensity 8100,5200,7,19999
+761,Infinix,Note 40 Pro 5G,12,32,108,MediaTek Dimensity 9000,5300,7,27999
+762,Infinix,Note 40 Racing Edition,12,32,108,MediaTek Dimensity 9200,5500,7,32999
+763,Infinix,Hot 40,8,32,50,MediaTek Helio G88,5000,7,12499
+764,Infinix,Hot 40i,4,8,13,Unisoc T606,5000,7,10999
+765,Infinix,Hot 40 Pro,8,32,108,MediaTek Helio G99,5000,7,14999
+766,Infinix,Zero 40,12,50,108,MediaTek Dimensity 8200,5000,7,24999
+767,Infinix,Zero 40 5G,12,50,108,MediaTek Dimensity 8200,5000,7,27999
+768,Infinix,Zero Flip,8,32,108,Qualcomm Snapdragon 778G,4500,7,32999
+769,Infinix,Note 40,8,32,108,MediaTek Helio G99,5000,7,17999
+770,Infinix,Note 40 Pro,12,32,108,MediaTek Dimensity 8100,5000,7,22999
+771,Infinix,Hot 30 128GB,8,8,50,MediaTek Helio G88,5000,7,12499
+772,Infinix,Hot 30i 128GB,4,8,13,Unisoc T606,5000,7,10999
+773,Infinix,Hot 30i NFC 128GB,4,8,13,Unisoc T606,5000,7,11499
+774,Infinix,Hot 30 Play 128GB,4,8,16,MediaTek Helio G37,6000,7,11999
+775,Infinix,Hot 30 5G 128GB,8,8,50,MediaTek Dimensity 810,5000,7,17999
+776,Infinix,Zero 30 256GB,8,50,108,MediaTek Dimensity 8020,5000,7,26999
+777,Infinix,Zero 30 5G 256GB,12,50,108,MediaTek Dimensity 8020,5000,7,29999
+778,Infinix,GT 10 Pro 256GB,8,32,108,MediaTek Dimensity 8050,5000,7,32999
+779,Infinix,Hot 12 128GB,6,8,13,MediaTek Helio G85,5000,7,11499
+780,Infinix,Hot 12 Play 128GB,4,8,13,Unisoc T610,6000,7,10499
+781,Infinix,Hot 12 Pro 128GB,8,8,50,Unisoc T616,5000,7,12999
+782,Infinix,Hot 12i 64GB,4,8,13,MediaTek Helio A22,5000,7,9999
+783,Infinix,Hot 20 128GB,6,8,50,MediaTek Helio G85,5000,7,12999
+784,Infinix,Hot 20 Play 128GB,4,8,13,MediaTek Helio G37,6000,7,10999
+785,Infinix,Hot 20s 128GB,8,8,50,MediaTek Helio G96,5000,7,14999
+786,Infinix,Hot 20 5G 128GB,6,8,50,MediaTek Dimensity 810,5000,7,16999
+787,Infinix,Hot 20i 64GB,4,8,13,MediaTek Helio G25,5000,7,9499
+788,Infinix,Hot 10T 128GB,4,8,48,MediaTek Helio G70,5000,7,10499
+789,Infinix,Hot 10S 128GB,6,8,48,MediaTek Helio G85,6000,7,11999
+790,Infinix,Hot 10S NFC 128GB,6,8,48,MediaTek Helio G85,6000,7,12499
+791,Infinix,Hot 10 Lite 64GB,3,8,13,MediaTek Helio A25,5000,7,7999
+792,Infinix,Hot 10 Play 64GB,4,8,13,MediaTek Helio G25,6000,7,9499
+793,Infinix,Hot 11 128GB,4,8,13,MediaTek Helio G70,5200,7,10999
+794,Infinix,Hot 11 Play 128GB,4,8,13,MediaTek Helio G35,6000,7,11499
+795,Infinix,Hot 11s 128GB,6,8,50,MediaTek Helio G88,5000,7,12999
+796,Infinix,Smart HD 32GB,2,5,8,MediaTek Helio A20,5000,6,5999
+797,Infinix,Note 8i 128GB,6,8,48,MediaTek Helio G80,5200,7,12999
+798,Infinix,Hot 10 Lite 64GB,3,8,13,MediaTek Helio A25,5000,7,7999
+799,Infinix,Note 8 128GB,6,16,64,MediaTek Helio G80,5200,7,15999
+800,Infinix,Zero 8i 128GB,8,16,48,MediaTek Helio G90T,4500,7,17999
+801,Infinix,Hot 10 128GB,4,8,16,MediaTek Helio G70,5200,7,10999
+802,Infinix,Zero 8 128GB,8,48,64,MediaTek Helio G90T,4500,7,19999
+803,Infinix,Smart 5 64GB,3,8,13,MediaTek Helio A20,5000,7,7499
+804,Honor,9X Lite,4,8,48,Kirin 710F,3750,6,15999
+805,Honor,30,8,32,40,Kirin 985 5G,4000,7,29999
+806,Honor,30 Pro,8,32,50,Kirin 990 5G,4000,7,39999
+807,Honor,30 Pro+,12,32,50,Kirin 990 5G,4000,7,45999
+808,Honor,30S,6,16,64,Kirin 820 5G,4000,6,22999
+809,Honor,X10,6,16,40,Kirin 820 5G,4300,7,19999
+810,Honor,X10 Max,8,8,48,MediaTek Dimensity 800,5000,7,25999
+811,Honor,Play 4,6,16,64,MediaTek Dimensity 800,4300,7,21999
+812,Honor,Play 4 Pro,8,32,40,Kirin 990 5G,4200,7,29999
+813,Honor,10X Lite,4,8,48,Kirin 710A,5000,7,13999
+814,Honor,V40,8,16,50,MediaTek Dimensity 1000+,4000,7,37999
+815,Honor,50,8,32,108,Qualcomm Snapdragon 778G,4300,7,37999
+816,Honor,50 Pro,8,32,108,Qualcomm Snapdragon 778G,4000,7,44999
+817,Honor,50 SE,8,16,108,MediaTek Dimensity 900,4000,7,29999
+818,Honor,X20,6,16,64,MediaTek Dimensity 900,4300,7,25999
+819,Honor,X20 SE,6,16,64,MediaTek Dimensity 700,4000,7,22999
+820,Honor,Play 5,8,16,64,MediaTek Dimensity 800U,3800,7,19999
+821,Honor,Play 5T,6,8,13,Unisoc T610,5000,6,14999
+822,Honor,Magic3,8,13,50,Qualcomm Snapdragon 888,4600,7,64999
+823,Honor,Magic3 Pro,8,13,50,Qualcomm Snapdragon 888+,4600,7,74999
+824,Honor,Magic3 Pro+,12,13,50,Qualcomm Snapdragon 888+,4600,7,84999
+825,Honor,60,8,32,108,Qualcomm Snapdragon 778G,4800,7,41999
+826,Honor,60 Pro,8,50,108,Qualcomm Snapdragon 778G+,4800,7,49999
+827,Honor,60 SE,8,16,64,MediaTek Dimensity 900,4300,7,29999
+828,Honor,X30,6,16,48,Qualcomm Snapdragon 695,4800,7,27999
+829,Honor,X30i,6,16,48,MediaTek Dimensity 810,4000,7,22999
+830,Honor,X30 Max,8,8,64,MediaTek Dimensity 900,5000,7,35999
+831,Honor,Play 6,6,5,13,MediaTek MT6762G Helio G25,5000,7,12999
+832,Honor,Play 6T,6,5,13,MediaTek Dimensity 700,5000,7,16999
+833,Honor,Magic4,8,12,50,Qualcomm Snapdragon 8 Gen 1,4800,7,72999
+834,Honor,Magic4 Pro,8,12,50,Qualcomm Snapdragon 8 Gen 1,4600,7,84999
+835,Honor,Magic4 Ultimate,12,12,50,Qualcomm Snapdragon 8 Gen 1,4600,7,99999
+836,Honor,Magic V,12,42,50,Qualcomm Snapdragon 8 Gen 1,4750,8,149999
+837,Honor,70,8,32,54,Qualcomm Snapdragon 778G+,4800,7,46999
+838,Honor,70 Pro,8,50,54,MediaTek Dimensity 8000,4500,7,59999
+839,Honor,70 Pro+,12,50,54,MediaTek Dimensity 9000,4500,7,69999
+840,Honor,X40,6,8,50,Qualcomm Snapdragon 695,5100,7,26999
+841,Honor,X40i,6,8,50,MediaTek Dimensity 700,4000,7,22999
+842,Honor,Play 7,4,5,13,MediaTek Helio G37,5200,7,12499
+843,Honor,Play 7T,6,5,13,MediaTek Dimensity 6020,5200,7,14999
+844,Honor,Magic5,8,12,50,Qualcomm Snapdragon 8 Gen 2,5100,7,79999
+845,Honor,Magic5 Pro,12,12,50,Qualcomm Snapdragon 8 Gen 2,5100,7,99999
+846,Honor,Magic5 Ultimate,16,12,50,Qualcomm Snapdragon 8 Gen 2,5450,7,119999
+847,Honor,Magic Vs,12,16,50,Qualcomm Snapdragon 8+ Gen 1,5000,8,149999
+850,Honor,80 SE,8,32,64,MediaTek Dimensity 900,4600,7,34999
+851,Honor,X50,6,8,108,Qualcomm Snapdragon 6 Gen 1,5800,7,28999
+852,Honor,X50i,6,8,100,MediaTek Dimensity 6020,4500,7,21999
+853,Honor,Play 8,4,5,13,MediaTek Helio G36,5000,7,11499
+854,Honor,Play 8T,6,5,50,MediaTek Dimensity 6100+,5200,7,13999
+855,Honor,Magic6,8,12,50,Qualcomm Snapdragon 8 Gen 3,5200,7,89999
+856,Honor,Magic6 Pro,12,12,50,Qualcomm Snapdragon 8 Gen 3,5500,7,109999
+857,Honor,Magic6 Ultimate,16,12,50,Qualcomm Snapdragon 8 Gen 3,5550,7,129999
+861,Honor,90 SE,8,32,64,MediaTek Dimensity 900,4600,7,34999
+862,Honor,X60,6,8,108,Qualcomm Snapdragon 6 Gen 1,5800,7,28999
+863,Honor,X60i,6,8,100,MediaTek Dimensity 6020,4500,7,21999
+864,Honor,Play 9,4,5,13,MediaTek Helio G36,5000,7,11499
+865,Honor,Play 9T,6,5,50,MediaTek Dimensity 6100+,5200,7,13999
+866,Honor,Magic7,8,12,50,Qualcomm Snapdragon 8 Gen 3,5200,7,89999
+867,Honor,Magic7 Pro,12,12,50,Qualcomm Snapdragon 8 Gen 3,5500,7,109999
+868,Honor,Magic7 Ultimate,16,12,50,Qualcomm Snapdragon 8 Gen 3,5550,7,129999
+870,Honor,Pad 6,4,2,5,Qualcomm Snapdragon 662,5100,10,17999
+871,Honor,Pad X6,3,2,5,MediaTek MT8768T,5100,10,14999
+872,Honor,Pad 7,4,2,5,MediaTek Helio G80,5100,10,19999
+873,Honor,Tablet V7,6,8,13,MediaTek Dimensity 800,7250,10,34999
+874,Honor,Tablet V7 Pro,8,8,13,MediaTek Dimensity 1300T,7250,11,44999
+875,Honor,Pad 8,6,5,5,Qualcomm Snapdragon 680,7250,12,24999
+876,Honor,Pad X8,4,2,5,MediaTek Helio G80,5100,10,16999
+877,Honor,Pad X8 Lite,3,2,5,MediaTek MT8786,5000,10,12999
+878,Honor,Pad V8,6,5,13,MediaTek Dimensity 8020,7250,11,39999
+879,Honor,Pad V8 Pro,8,8,13,MediaTek Dimensity 9000,8500,12,54999
+880,Honor,Pad 9,8,8,13,Qualcomm Snapdragon 6 Gen 1,8300,12,34999
+881,Honor,Pad 9 Pro,12,8,13,MediaTek Dimensity 8100,9000,13,44999
+882,Honor,Pad X9,6,5,8,Qualcomm Snapdragon 685,7250,12,22999
+883,Honor,Pad X8 Pro,4,2,5,MediaTek Helio G80,5100,10,16999
+884,Honor,MagicPad 13,12,8,13,Qualcomm Snapdragon 8+ Gen 1,10000,13,64999
+885,Honor,MagicPad 2,16,12,16,Qualcomm Snapdragon 8 Gen 2,10500,13,74999
+886,Honor,Pad X8a,4,2,5,MediaTek MT8786,5000,10,12999
+887,Honor,Pad X8a Kids Edition,3,2,5,MediaTek MT8786,5100,10,10999
+888,Honor,Pad X9 Pro,8,8,13,Qualcomm Snapdragon 7s Gen 2,8000,12,29999
+889,Honor,Pad V9,8,8,13,MediaTek Dimensity 9000,8500,12,54999
+890,Honor,Pad GT Pro,12,12,16,Qualcomm Snapdragon 8 Gen 3,10500,14,84999
+891,Honor,Pad X10,6,5,8,Qualcomm Snapdragon 685,8850,12,29999
+892,Honor,Pad X10 Pro,8,8,13,Qualcomm Snapdragon 7s Gen 2,9000,13,39999
+893,Honor,MagicPad 3,12,12,16,Qualcomm Snapdragon 8 Gen 3,10500,13,64999
+894,Honor,Pad V10,8,8,13,MediaTek Dimensity 9000,8500,12,54999
+895,POCO,F2 Pro 128GB,6,20,64,Snapdragon 865,4700,7,37999
+896,POCO,M2 Pro 64GB,4,16,48,Snapdragon 720G,5000,7,13999
+897,POCO,X3 NFC 128GB,6,20,64,Snapdragon 732G,5160,7,16999
+898,POCO,M3 64GB,4,8,48,Snapdragon 662,6000,7,10999
+899,POCO,F3 128GB,6,20,48,Snapdragon 870,4520,7,29999
+900,POCO,X3 Pro 128GB,6,20,48,Snapdragon 860,5160,7,18999
+901,POCO,M3 Pro 5G 64GB,4,8,48,MediaTek Dimensity 700,5000,6,13999
+902,POCO,F3 GT 128GB,6,16,64,MediaTek Dimensity 1200,5065,7,25999
+903,POCO,X3 GT 128GB,6,16,64,MediaTek Dimensity 1100,5000,7,21999
+904,POCO,M4 Pro 5G 128GB,4,16,50,MediaTek Dimensity 810,5000,7,14999
+905,POCO,F4 128GB,6,20,64,Snapdragon 870,4500,7,27999
+906,POCO,F4 GT 128GB,8,20,64,Snapdragon 8 Gen 1,4700,7,39999
+907,POCO,X4 Pro 5G 128GB,6,16,108,Snapdragon 695,5000,7,18999
+908,POCO,M4 Pro 128GB,6,16,64,MediaTek Helio G96,5000,6,14999
+909,POCO,M5 128GB,4,5,50,MediaTek Helio G99,5000,7,12499
+910,POCO,M5s 128GB,4,13,64,MediaTek Helio G95,5000,6,13999
+911,POCO,F5 128GB,6,16,64,Snapdragon 7+ Gen 2,5000,7,29999
+912,POCO,F5 Pro 256GB,8,20,64,Snapdragon 8+ Gen 1,5160,7,39999
+913,POCO,X5 128GB,6,13,48,Snapdragon 695,5000,7,18999
+914,POCO,X5 Pro 128GB,6,16,108,Snapdragon 778G,5000,7,22999
+915,POCO,M6 64GB,4,8,50,MediaTek Helio G88,5000,7,12999
+916,POCO,M6 Pro 128GB,6,8,50,Snapdragon 4 Gen 1,5000,7,14999
+917,POCO,X6 128GB,6,16,64,MediaTek Dimensity 8100,5000,7,21999
+918,POCO,X6 Pro 256GB,8,20,108,MediaTek Dimensity 8300,5000,7,24999
+919,POCO,F6 128GB,6,20,64,Snapdragon 8 Gen 2,5000,7,34999
+920,POCO,F6 Pro 256GB,8,20,108,Snapdragon 8+ Gen 2,5160,7,44999
+921,POCO,C65 64GB,4,5,50,MediaTek Helio G85,5000,6,10999
+922,POCO,X7 128GB,6,16,64,MediaTek Dimensity 8200,5000,7,22999
+923,POCO,X7 Pro 256GB,8,20,108,MediaTek Dimensity 8400,6000,7,27999
+924,POCO,M7 5G 128GB,6,8,50,MediaTek Dimensity 7025,5110,7,15999
+925,Poco,Pad 5G 128GB,8,8,8,Snapdragon 7s Gen 2,10000,12,23999
+926,Poco,Pad 5G 256GB,8,8,8,Snapdragon 7s Gen 2,10000,12,25999
